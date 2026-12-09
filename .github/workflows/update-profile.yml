@@ -40,12 +40,12 @@ jobs:
             const rows = [];
             for (const project of projects) {
               const repoPath = `TashanGKD/${project.repo}`;
-              const stars = `![Stars](https://img.shields.io/github/stars/${repoPath}?style=flat-square&logo=github&label=Stars&color=yellow)`;
-              const forks = `![Forks](https://img.shields.io/github/forks/${repoPath}?style=flat-square&logo=github&label=Forks&color=blue)`;
+              const stars = `![Stars](https://img.shields.io/github/stars/${repoPath}?style=flat-square&logo=github&label=%20&color=yellow)`;
+              const forks = `![Forks](https://img.shields.io/github/forks/${repoPath}?style=flat-square&logo=git&label=%20&color=blue)`;
               const language = project.languageOverride
                 ? `![${project.languageOverride}](https://img.shields.io/badge/${project.languageOverride}-grey?style=flat-square)`
                 : `![Language](https://img.shields.io/github/languages/top/${repoPath}?style=flat-square)`;
-              rows.push(`| [${project.repo}](https://github.com/${repoPath}) | ${project.intro} | ${stars} ${forks} | ${language} | ${project.link} |`);
+              rows.push(`| [${project.repo}](https://github.com/${repoPath}) | ${project.intro} | ${stars}&nbsp;${forks} | ${language} | ${project.link} |`);
             }
 
             const table = [
