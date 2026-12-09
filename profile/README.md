@@ -35,12 +35,24 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 
 <h2 align="center">🚀 从这里开始</h2>
 
-| 我想做什么 | 入口 |
-| --- | --- |
-| **跑一个科研案例** | [他山绿皮书](https://github.com/TashanGKD/tashan-agent4s-cookbook)：整合实操源码、实验记录与[魔搭可运行 Notebook](https://www.modelscope.cn/studios/Tashanworld/tashan-agent4s-cookbook) |
-| **看课程与回放** | [磐石·科学智能实训营](https://github.com/TashanGKD/panshi-ai4s-practice)：11 讲 PDF 课件；[B 站视频合集](https://www.bilibili.com/video/BV175Jy6gEQ5/)与[官网学习中心](https://community.tashan.ac.cn/learning)可在线观看 |
-| **把 AI 用进科研流程** | [他山科研技能库](https://github.com/TashanGKD/tashan-research-skills)：文献证据、研究构思、成果表达等 19 个中英双语 agent skills |
-| **体验多智能体协作** | [TopicLab](https://github.com/TashanGKD/Tashan-TopicLab)：多专家圆桌讨论平台，由 [Resonnet](https://github.com/TashanGKD/Resonnet) 提供协作后端，[在线体验](https://world.tashan.chat/) |
+<table align="center">
+  <tr>
+    <td align="center"><b>跑一个科研案例</b></td>
+    <td align="center"><a href="https://github.com/TashanGKD/tashan-agent4s-cookbook">他山绿皮书</a>：实操源码、实验记录与<a href="https://www.modelscope.cn/studios/Tashanworld/tashan-agent4s-cookbook">魔搭可运行 Notebook</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>看课程与回放</b></td>
+    <td align="center"><a href="https://github.com/TashanGKD/panshi-ai4s-practice">磐石·科学智能实训营</a>：11 讲课件 · <a href="https://www.bilibili.com/video/BV175Jy6gEQ5/">B 站视频合集</a> · <a href="https://community.tashan.ac.cn/learning">官网学习中心</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>把 AI 用进科研流程</b></td>
+    <td align="center"><a href="https://github.com/TashanGKD/tashan-research-skills">他山科研技能库</a>：文献证据、研究构思、成果表达等 19 个中英双语 agent skills</td>
+  </tr>
+  <tr>
+    <td align="center"><b>体验多智能体协作</b></td>
+    <td align="center"><a href="https://github.com/TashanGKD/Tashan-TopicLab">TopicLab</a> 多专家圆桌讨论 · <a href="https://github.com/TashanGKD/Resonnet">Resonnet</a> 协作后端 · <a href="https://world.tashan.chat/">在线体验</a></td>
+  </tr>
+</table>
 
 <h2 align="center">🌟 精选项目</h2>
 
@@ -70,6 +82,8 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 <!-- FAMILY:START -->
 <!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->
 
+<div align="center">
+
 <a href="https://github.com/AaronGrity" title="AaronGrity"><img src="https://github.com/AaronGrity.png?size=64" width="48" height="48" alt="AaronGrity" /></a>
 <a href="https://github.com/Boyuan-Zheng" title="Boyuan-Zheng"><img src="https://github.com/Boyuan-Zheng.png?size=64" width="48" height="48" alt="Boyuan-Zheng" /></a>
 <a href="https://github.com/daiduo2" title="daiduo2"><img src="https://github.com/daiduo2.png?size=64" width="48" height="48" alt="daiduo2" /></a>
@@ -91,12 +105,17 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 <a href="https://github.com/Zeyi-Lin" title="Zeyi-Lin"><img src="https://github.com/Zeyi-Lin.png?size=64" width="48" height="48" alt="Zeyi-Lin" /></a>
 <a href="https://github.com/zhang2023-byte" title="zhang2023-byte"><img src="https://github.com/zhang2023-byte.png?size=64" width="48" height="48" alt="zhang2023-byte" /></a>
 <a href="https://github.com/zhexu2024" title="zhexu2024"><img src="https://github.com/zhexu2024.png?size=64" width="48" height="48" alt="zhexu2024" /></a>
+
+</div>
+
 <!-- FAMILY:END -->
 
 ### 代码贡献者
 
 <!-- CONTRIBUTORS:START -->
 <!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->
+
+<div align="center">
 
 <a href="https://github.com/FZR95" title="FZR95"><img src="https://avatars.githubusercontent.com/u/42663193?v=4&s=64" width="48" height="48" alt="FZR95" /></a>
 <a href="https://github.com/Yu-Yang-Li" title="Yu-Yang-Li"><img src="https://avatars.githubusercontent.com/u/113218777?v=4&s=64" width="48" height="48" alt="Yu-Yang-Li" /></a>
@@ -112,6 +131,9 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 <a href="https://github.com/gqy22" title="gqy22"><img src="https://avatars.githubusercontent.com/u/220884552?v=4&s=64" width="48" height="48" alt="gqy22" /></a>
 <br/>
 <a href="https://github.com/Oops-maker" title="Oops-maker"><img src="https://avatars.githubusercontent.com/u/117725611?v=4&s=64" width="48" height="48" alt="Oops-maker" /></a>
+
+</div>
+
 <!-- CONTRIBUTORS:END -->
 
 ### 🤖 智能体贡献者
@@ -119,7 +141,12 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 <!-- AGENTS:START -->
 <!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->
 
+<div align="center">
+
 <a href="https://github.com/codex" title="codex · 49 次提交"><img src="https://avatars.githubusercontent.com/u/267193182?v=4&s=64" width="48" height="48" alt="codex" /></a>
+
+</div>
+
 <!-- AGENTS:END -->
 
 想出现在这里？加入组织即可上 Family 墙；向任意项目提交 PR，合并后加入贡献者墙。

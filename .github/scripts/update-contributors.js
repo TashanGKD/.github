@@ -71,7 +71,7 @@ module.exports = async function updateContributors({ github, core }) {
       core.setFailed(`${startMarker} markers not found in ${README_PATH}`);
       return null;
     }
-    const section = [startMarker, '<!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->', '', body, ''].join('\n');
+    const section = [startMarker, '<!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->', '', '<div align="center">', '', body, '', '</div>', ''].join('\n');
     return readme.slice(0, startIndex) + section + readme.slice(endIndex);
   }
 

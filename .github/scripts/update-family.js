@@ -44,7 +44,7 @@ module.exports = async function updateFamily({ github, core }) {
     core.setFailed('FAMILY markers not found in profile/README.md');
     return;
   }
-  const section = [START, '<!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->', '', rows.join('\n<br/>\n'), ''].join('\n');
+  const section = [START, '<!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->', '', '<div align="center">', '', rows.join('\n<br/>\n'), '', '</div>', ''].join('\n');
   fs.writeFileSync(README_PATH, readme.slice(0, startIndex) + section + readme.slice(endIndex));
   core.info(`Family wall updated: ${logins.length} members`);
 };
