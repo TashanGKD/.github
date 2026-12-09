@@ -52,7 +52,7 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 
 | 项目 | 简介 | 数据 | 入口 |
 | --- | --- | --- | --- |
-| [tashan-agent4s-cookbook](https://github.com/TashanGKD/tashan-agent4s-cookbook) | 他山绿皮书｜科学智能实战手册，跨领域实操源码与可运行 Notebook | ⭐ 0 · ⑂ 0 · HTML | [魔搭运行](https://www.modelscope.cn/studios/Tashanworld/tashan-ai4s-cookbook?mode=full) |
+| [tashan-agent4s-cookbook](https://github.com/TashanGKD/tashan-agent4s-cookbook) | 他山绿皮书｜科学智能实战手册，跨领域实操源码与可运行 Notebook | ⭐ 5 · ⑂ 0 · HTML | [魔搭运行](https://www.modelscope.cn/studios/Tashanworld/tashan-ai4s-cookbook?mode=full) |
 | [panshi-ai4s-practice](https://github.com/TashanGKD/panshi-ai4s-practice) | 磐石·科学智能实训营 11 讲课件与课程设计理念 | ⭐ 12 · ⑂ 4 · — | [视频合集](https://www.bilibili.com/video/BV175Jy6gEQ5/) |
 | [tashan-research-skills](https://github.com/TashanGKD/tashan-research-skills) | 面向科研场景的中英双语 agent 技能库：文献综述、证据核查、写作、幻灯片与科研制图 | ⭐ 24 · ⑂ 1 · Python | [贡献指南](https://github.com/TashanGKD/tashan-research-skills/blob/main/CONTRIBUTING.md) |
 | [Tashan-TopicLab](https://github.com/TashanGKD/Tashan-TopicLab) | AI 驱动的多专家圆桌讨论平台：话题工作区、多轮自主讨论与 @专家 交互 | ⭐ 5 · ⑂ 4 · Python | [他山世界](https://world.tashan.chat/) |
