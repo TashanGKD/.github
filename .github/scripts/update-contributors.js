@@ -10,11 +10,6 @@ const BOT_PATTERN = /bot$|\[bot\]|^dependabot|^github-actions|^renovate|^actions
 const AGENT_LOGINS = new Set([
   'codex',
   'claude',
-  'claude-code',
-  'qwen',
-  'qwen-code',
-  'daiduo2',
-  'gqy22',
 ]);
 
 module.exports = async function updateContributors({ github, core }) {

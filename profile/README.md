@@ -78,11 +78,14 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 <a href="https://github.com/gqy20" title="gqy20"><img src="https://avatars.githubusercontent.com/u/150650455?v=4&s=64" width="48" height="48" alt="gqy20" /></a>
 <a href="https://github.com/Boyuan-Zheng" title="Boyuan-Zheng"><img src="https://avatars.githubusercontent.com/u/200292378?v=4&s=64" width="48" height="48" alt="Boyuan-Zheng" /></a>
 <a href="https://github.com/zhang2023-byte" title="zhang2023-byte"><img src="https://avatars.githubusercontent.com/u/136783900?v=4&s=64" width="48" height="48" alt="zhang2023-byte" /></a>
+<a href="https://github.com/daiduo2" title="daiduo2"><img src="https://avatars.githubusercontent.com/u/217435942?v=4&s=64" width="48" height="48" alt="daiduo2" /></a>
 <a href="https://github.com/wanggongjun" title="wanggongjun"><img src="https://avatars.githubusercontent.com/u/243345932?v=4&s=64" width="48" height="48" alt="wanggongjun" /></a>
 <a href="https://github.com/Gunselheli" title="Gunselheli"><img src="https://avatars.githubusercontent.com/u/125200242?v=4&s=64" width="48" height="48" alt="Gunselheli" /></a>
 <a href="https://github.com/yrjmdqmmx" title="yrjmdqmmx"><img src="https://avatars.githubusercontent.com/u/177990668?v=4&s=64" width="48" height="48" alt="yrjmdqmmx" /></a>
 <a href="https://github.com/Zeyi-Lin" title="Zeyi-Lin"><img src="https://avatars.githubusercontent.com/u/58305964?v=4&s=64" width="48" height="48" alt="Zeyi-Lin" /></a>
 <a href="https://github.com/16571" title="16571"><img src="https://avatars.githubusercontent.com/u/234746169?v=4&s=64" width="48" height="48" alt="16571" /></a>
+<a href="https://github.com/gqy22" title="gqy22"><img src="https://avatars.githubusercontent.com/u/220884552?v=4&s=64" width="48" height="48" alt="gqy22" /></a>
+<br/>
 <a href="https://github.com/Oops-maker" title="Oops-maker"><img src="https://avatars.githubusercontent.com/u/117725611?v=4&s=64" width="48" height="48" alt="Oops-maker" /></a>
 <!-- CONTRIBUTORS:END -->
 
@@ -92,8 +95,6 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 <!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->
 
 <a href="https://github.com/codex" title="codex · 49 次提交"><img src="https://avatars.githubusercontent.com/u/267193182?v=4&s=64" width="48" height="48" alt="codex" /></a>
-<a href="https://github.com/daiduo2" title="daiduo2 · 15 次提交"><img src="https://avatars.githubusercontent.com/u/217435942?v=4&s=64" width="48" height="48" alt="daiduo2" /></a>
-<a href="https://github.com/gqy22" title="gqy22 · 1 次提交"><img src="https://avatars.githubusercontent.com/u/220884552?v=4&s=64" width="48" height="48" alt="gqy22" /></a>
 <!-- AGENTS:END -->
 
 想出现在这里？向任意项目提交 PR，合并后你的头像会自动加入贡献者墙。
