@@ -17,17 +17,17 @@
 
 他山以科学价值为导向，汇聚具有好奇心、科学探索精神与开放共享理念的多学科青年同行者，致力于促进学科交叉与科学研究，推动青年科研创新。
 
-这里有科学向善的知识共享空间、青年科学思想的表达舞台、跨学科灵感碰撞的共创机会。
-
-通过前沿研究解读与评述、AI for Science 方法与案例教程、共学实训和科研创新实践，连接知识、人才与资源，支持科学探索者从学习走向实践、从探索走向创新。
-
-让知识得以积累与传承，让探索者被看见、彼此成就，让科学探索不断拓展人类认知的边界。
-
 Guided by scientific value, TaShan brings together young scientific explorers across disciplines who share curiosity, a spirit of exploration, and a commitment to openness and knowledge sharing. We foster interdisciplinary exchange, scientific research, and innovation.
+
+这里有科学向善的知识共享空间、青年科学思想的表达舞台、跨学科灵感碰撞的共创机会。
 
 Here, Science for Good finds expression in open knowledge sharing, a platform for young scientific voices, and opportunities for collaborative exploration across disciplines.
 
+通过前沿研究解读与评述、AI for Science 方法与案例教程、共学实训和科研创新实践，连接知识、人才与资源，支持科学探索者从学习走向实践、从探索走向创新。
+
 Through frontier research reviews, hands-on AI for Science methods and case studies, collaborative learning, and research practice, we connect knowledge, people, and resources—supporting scientific explorers as they move from learning to practice and from exploration to innovation.
+
+让知识得以积累与传承，让探索者被看见、彼此成就，让科学探索不断拓展人类认知的边界。
 
 We strive to preserve and share knowledge, recognize contributions and help explorers thrive together, and advance scientific exploration beyond the boundaries of human understanding.
 
