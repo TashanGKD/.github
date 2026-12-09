@@ -1,0 +1,93 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tashan-logo-dark.png">
+  <img alt="他山 TASHAN" src="assets/tashan-logo-light.png" width="420">
+</picture>
+
+### 与科学探索者同行
+
+**For Scientific Exploring in the Age of AI**
+
+[官方网站](https://tashan.ac.cn/) · [学习中心](https://community.tashan.ac.cn/learning) · [他山世界](https://world.tashan.chat/) · [Bilibili](https://space.bilibili.com/1258930556) · [Email](mailto:tashanxkjc@163.com)
+
+</div>
+
+---
+
+他山以科学价值为导向，汇聚具有好奇心、科学探索精神与开放共享理念的多学科青年同行者，致力于促进学科交叉与科学研究，推动青年科研创新。
+
+这里有科学向善的知识共享空间、青年科学思想的表达舞台、跨学科灵感碰撞的共创机会。
+
+通过前沿研究解读与评述、AI for Science 方法与案例教程、共学实训和科研创新实践，连接知识、人才与资源，支持科学探索者从学习走向实践、从探索走向创新。
+
+让知识得以积累与传承，让探索者被看见、彼此成就，让科学探索不断拓展人类认知的边界。
+
+<details>
+<summary><b>About TaShan (English)</b></summary>
+
+Guided by scientific value, TaShan brings together young scientific explorers across disciplines who share curiosity, a spirit of exploration, and a commitment to openness and knowledge sharing. We foster interdisciplinary exchange, scientific research, and innovation.
+
+Here, Science for Good finds expression in open knowledge sharing, a platform for young scientific voices, and opportunities for collaborative exploration across disciplines.
+
+Through frontier research reviews, hands-on AI for Science methods and case studies, collaborative learning, and research practice, we connect knowledge, people, and resources—supporting scientific explorers as they move from learning to practice and from exploration to innovation.
+
+We strive to preserve and share knowledge, recognize contributions and help explorers thrive together, and advance scientific exploration beyond the boundaries of human understanding.
+
+</details>
+
+## 🚀 从这里开始
+
+| 我想做什么 | 入口 |
+| --- | --- |
+| **跑一个科研案例** | [他山绿皮书](https://github.com/TashanGKD/tashan-agent4s-cookbook)：整合实操源码、实验记录与[魔搭可运行 Notebook](https://www.modelscope.cn/studios/Tashanworld/tashan-ai4s-cookbook?mode=full) |
+| **看课程与回放** | [磐石·科学智能实训营](https://github.com/TashanGKD/panshi-ai4s-practice)：11 讲 PDF 课件；[B 站视频合集](https://www.bilibili.com/video/BV175Jy6gEQ5/)与[官网学习中心](https://community.tashan.ac.cn/learning)可在线观看 |
+| **把 AI 用进科研流程** | [他山科研技能库](https://github.com/TashanGKD/tashan-research-skills)：文献证据、研究构思、成果表达等 19 个中英双语 agent skills |
+| **体验多智能体协作** | [TopicLab](https://github.com/TashanGKD/Tashan-TopicLab)：多专家圆桌讨论平台，由 [Resonnet](https://github.com/TashanGKD/Resonnet) 提供协作后端，[在线体验](https://world.tashan.chat/) |
+
+## 🌟 精选项目
+
+| 项目 | 简介 | 入口 |
+| --- | --- | --- |
+| [tashan-agent4s-cookbook](https://github.com/TashanGKD/tashan-agent4s-cookbook) | 他山绿皮书｜科学智能实战手册，跨领域实操源码与可运行 Notebook | [魔搭运行](https://www.modelscope.cn/studios/Tashanworld/tashan-ai4s-cookbook?mode=full) |
+| [panshi-ai4s-practice](https://github.com/TashanGKD/panshi-ai4s-practice) | 磐石·科学智能实训营 11 讲课件与课程设计理念 | [视频合集](https://www.bilibili.com/video/BV175Jy6gEQ5/) |
+| [tashan-research-skills](https://github.com/TashanGKD/tashan-research-skills) | 面向科研场景的中英双语 agent 技能库：文献综述、证据核查、写作、幻灯片与科研制图 | [贡献指南](https://github.com/TashanGKD/tashan-research-skills/blob/main/CONTRIBUTING.md) |
+| [Tashan-TopicLab](https://github.com/TashanGKD/Tashan-TopicLab) | AI 驱动的多专家圆桌讨论平台：话题工作区、多轮自主讨论与 @专家 交互 | [他山世界](https://world.tashan.chat/) |
+| [Resonnet](https://github.com/TashanGKD/Resonnet) | 多智能体认知对齐与受控协作后端 | [文档](https://github.com/TashanGKD/Resonnet/tree/main/docs) |
+| [TaShan-PaperChecker](https://github.com/TashanGKD/TaShan-PaperChecker) | 论文引用合规检查：GB/T 7714 规则引擎，支持 UCAS 学位论文规范 | [在线使用](https://cite.tashan.chat) |
+
+更多项目见 [全部仓库](https://github.com/orgs/TashanGKD/repositories)。
+
+## 🤝 参与共建
+
+- **贡献代码与技能**：从各仓库的 Issues 和贡献指南开始，欢迎提交 PR（如 [科研技能库贡献指南](https://github.com/TashanGKD/tashan-research-skills/blob/main/CONTRIBUTING.md)、[TopicLab 贡献指南](https://github.com/TashanGKD/Tashan-TopicLab/blob/main/CONTRIBUTING.md)）。
+- **加入讨论**：扫码加入[他山绿皮书交流群](https://world.tashan.chat/qr/cookbook)（二维码动态更新，长期有效）。
+- **联系社区**：合作与咨询请致信 [tashanxkjc@163.com](mailto:tashanxkjc@163.com)。
+
+## 💛 贡献者
+
+感谢每一位参与他山开源项目的同行者。
+
+**[Tashan-TopicLab](https://github.com/TashanGKD/Tashan-TopicLab)**
+
+<a href="https://github.com/TashanGKD/Tashan-TopicLab/graphs/contributors"><img src="https://contrib.rocks/image?repo=TashanGKD/Tashan-TopicLab" alt="TopicLab 贡献者" /></a>
+
+**[Resonnet](https://github.com/TashanGKD/Resonnet)**
+
+<a href="https://github.com/TashanGKD/Resonnet/graphs/contributors"><img src="https://contrib.rocks/image?repo=TashanGKD/Resonnet" alt="Resonnet 贡献者" /></a>
+
+**[tashan-research-skills](https://github.com/TashanGKD/tashan-research-skills)**
+
+<a href="https://github.com/TashanGKD/tashan-research-skills/graphs/contributors"><img src="https://contrib.rocks/image?repo=TashanGKD/tashan-research-skills" alt="科研技能库贡献者" /></a>
+
+**[tashan-agent4s-cookbook](https://github.com/TashanGKD/tashan-agent4s-cookbook)**
+
+<a href="https://github.com/TashanGKD/tashan-agent4s-cookbook/graphs/contributors"><img src="https://contrib.rocks/image?repo=TashanGKD/tashan-agent4s-cookbook" alt="他山绿皮书贡献者" /></a>
+
+想出现在这里？从任意项目的 Issue 或 PR 开始，你的头像会自动加入对应项目的贡献者墙。
+
+---
+
+<div align="center">
+<sub>他山科学智能社区 · 由中国科学院大学他山学科交叉创新协会发起</sub>
+</div>
