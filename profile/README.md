@@ -71,6 +71,19 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 
 更多项目见 [全部仓库](https://github.com/orgs/TashanGKD/repositories)。
 
+<h2 align="center">📈 开源活动</h2>
+
+<!-- ACTIVITY:START -->
+<!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->
+
+<div align="center">
+
+<img src="assets/activity.svg" width="800" alt="他山开源活动" />
+
+</div>
+
+<!-- ACTIVITY:END -->
+
 <h2 align="center">🤝 参与共建</h2>
 
 - **贡献代码与技能**：从各仓库的 Issues 和贡献指南开始，欢迎提交 PR（如 [科研技能库贡献指南](https://github.com/TashanGKD/tashan-research-skills/blob/main/CONTRIBUTING.md)、[TopicLab 贡献指南](https://github.com/TashanGKD/Tashan-TopicLab/blob/main/CONTRIBUTING.md)）。

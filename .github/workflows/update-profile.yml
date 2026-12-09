@@ -92,11 +92,19 @@ jobs:
             const updateFamily = require('./.github/scripts/update-family.js');
             await updateFamily({ github, core });
 
+      - name: Rebuild activity graph
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const updateActivity = require('./.github/scripts/update-activity.js');
+            await updateActivity({ github, core });
+
       - name: Commit changes
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add profile/README.md
+          git add profile/README.md profile/assets/activity.svg
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
