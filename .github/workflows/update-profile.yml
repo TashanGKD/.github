@@ -30,7 +30,7 @@ jobs:
           script: |
             const projects = [
               { repo: 'tashan-agent4s-cookbook', intro: '他山绿皮书｜科学智能实战手册，跨领域实操源码与可运行 Notebook', link: '[魔搭运行](https://www.modelscope.cn/studios/Tashanworld/tashan-ai4s-cookbook?mode=full)' },
-              { repo: 'panshi-ai4s-practice', intro: '磐石·科学智能实训营 11 讲课件与课程设计理念', link: '[视频合集](https://www.bilibili.com/video/BV175Jy6gEQ5/)' },
+              { repo: 'panshi-ai4s-practice', intro: '磐石·科学智能实训营 11 讲课件与课程设计理念', languageOverride: 'Docs', link: '[视频合集](https://www.bilibili.com/video/BV175Jy6gEQ5/)' },
               { repo: 'tashan-research-skills', intro: '面向科研场景的中英双语 agent 技能库：文献综述、证据核查、写作、幻灯片与科研制图', link: '[贡献指南](https://github.com/TashanGKD/tashan-research-skills/blob/main/CONTRIBUTING.md)' },
               { repo: 'Tashan-TopicLab', intro: 'AI 驱动的多专家圆桌讨论平台：话题工作区、多轮自主讨论与 @专家 交互', link: '[他山世界](https://world.tashan.chat/)' },
               { repo: 'Resonnet', intro: '多智能体认知对齐与受控协作后端', link: '[文档](https://github.com/TashanGKD/Resonnet/tree/main/docs)' },
@@ -39,17 +39,18 @@ jobs:
 
             const rows = [];
             for (const project of projects) {
-              const { data: repoInfo } = await github.rest.repos.get({ owner: 'TashanGKD', repo: project.repo });
-              const stars = repoInfo.stargazers_count;
-              const forks = repoInfo.forks_count;
-              const language = repoInfo.language || '—';
-              const stats = `⭐ ${stars} · ⑂ ${forks} · ${language}`;
-              rows.push(`| [${project.repo}](${repoInfo.html_url}) | ${project.intro} | ${stats} | ${project.link} |`);
+              const repoPath = `TashanGKD/${project.repo}`;
+              const stars = `![Stars](https://img.shields.io/github/stars/${repoPath}?style=flat-square&logo=github&label=Stars&color=yellow)`;
+              const forks = `![Forks](https://img.shields.io/github/forks/${repoPath}?style=flat-square&logo=github&label=Forks&color=blue)`;
+              const language = project.languageOverride
+                ? `![${project.languageOverride}](https://img.shields.io/badge/${project.languageOverride}-grey?style=flat-square)`
+                : `![Language](https://img.shields.io/github/languages/top/${repoPath}?style=flat-square)`;
+              rows.push(`| [${project.repo}](https://github.com/${repoPath}) | ${project.intro} | ${stars} ${forks} | ${language} | ${project.link} |`);
             }
 
             const table = [
-              '| 项目 | 简介 | 数据 | 入口 |',
-              '| --- | --- | --- | --- |',
+              '| 项目 | 简介 | Stars / Forks | 语言 | 入口 |',
+              '| --- | --- | --- | --- | --- |',
               ...rows,
             ].join('\n');
 
@@ -66,7 +67,7 @@ jobs:
             }
             const section = [
               startMarker,
-              '<!-- 此表格由 GitHub Actions 自动刷新数据（stars / forks / 语言），项目清单与简介在 workflow 中维护 -->',
+              '<!-- 徽章由 shields.io 实时渲染；项目清单与简介在 workflow 中维护，此表格由 GitHub Actions 校正 -->',
               '',
               table,
               '',
