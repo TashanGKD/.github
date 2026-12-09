@@ -29,7 +29,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
             const projects = [
-              { repo: 'tashan-agent4s-cookbook', intro: '他山绿皮书｜科学智能实战手册，跨领域实操源码与可运行 Notebook', link: '[魔搭运行](https://www.modelscope.cn/studios/Tashanworld/tashan-ai4s-cookbook?mode=full)' },
+              { repo: 'tashan-agent4s-cookbook', intro: '他山绿皮书｜科学智能实战手册，跨领域实操源码与可运行 Notebook', link: '[魔搭运行](https://www.modelscope.cn/studios/Tashanworld/tashan-agent4s-cookbook)' },
               { repo: 'panshi-ai4s-practice', intro: '磐石·科学智能实训营 11 讲课件与课程设计理念', languageOverride: 'Docs', link: '[视频合集](https://www.bilibili.com/video/BV175Jy6gEQ5/)' },
               { repo: 'tashan-research-skills', intro: '面向科研场景的中英双语 agent 技能库：文献综述、证据核查、写作、幻灯片与科研制图', link: '[贡献指南](https://github.com/TashanGKD/tashan-research-skills/blob/main/CONTRIBUTING.md)' },
               { repo: 'Tashan-TopicLab', intro: 'AI 驱动的多专家圆桌讨论平台：话题工作区、多轮自主讨论与 @专家 交互', link: '[他山世界](https://world.tashan.chat/)' },
@@ -83,6 +83,14 @@ jobs:
           script: |
             const updateContributors = require('./.github/scripts/update-contributors.js');
             await updateContributors({ github, core });
+
+      - name: Rebuild family wall
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const updateFamily = require('./.github/scripts/update-family.js');
+            await updateFamily({ github, core });
 
       - name: Commit changes
         run: |

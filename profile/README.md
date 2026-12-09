@@ -9,11 +9,13 @@
 
 **For Scientific Exploring in the Age of AI**
 
-<a href="https://tashan.ac.cn/"><img src="assets/icon-world.png" height="20" alt="官方网站" /></a>&ensp;[官方网站](https://tashan.ac.cn/)&emsp;<a href="https://community.tashan.ac.cn/learning"><img src="assets/icon-learning.png" height="20" alt="学习中心" /></a>&ensp;[学习中心](https://community.tashan.ac.cn/learning)&emsp;<a href="https://world.tashan.chat/"><img src="assets/icon-world.png" height="20" alt="他山世界" /></a>&ensp;[他山世界](https://world.tashan.chat/)&emsp;<a href="https://space.bilibili.com/1258930556"><img src="assets/icon-bilibili.png" height="20" alt="Bilibili" /></a>&ensp;[Bilibili](https://space.bilibili.com/1258930556)&emsp;✉️&ensp;[Email](mailto:tashanxkjc@163.com)
+<a href="https://tashan.ac.cn/"><img src="https://img.shields.io/badge/Official%20Website-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99-2c7376?style=for-the-badge" alt="官方网站" /></a>&emsp;<a href="https://community.tashan.ac.cn/learning"><img src="https://img.shields.io/badge/Learning-%E5%AD%A6%E4%B9%A0%E4%B8%AD%E5%BF%83-4fa8aa?style=for-the-badge" alt="学习中心" /></a>&emsp;<a href="https://world.tashan.chat/"><img src="https://img.shields.io/badge/Tashan%20World-%E4%BB%96%E5%B1%B1%E4%B8%96%E7%95%8C-1a1a1a?style=for-the-badge" alt="他山世界" /></a>&emsp;<a href="https://www.modelscope.cn/organization/Tashanworld"><img src="https://img.shields.io/badge/ModelScope-%E9%AD%94%E6%90%AD-624aff?style=for-the-badge" alt="魔搭主页" /></a>&emsp;<a href="https://space.bilibili.com/1258930556"><img src="https://img.shields.io/badge/Bilibili-B%E7%AB%99-ff69b4?style=for-the-badge&logo=bilibili&logoColor=white" alt="B站" /></a>&emsp;<a href="mailto:tashanxkjc@163.com"><img src="https://img.shields.io/badge/Email-%E8%81%94%E7%B3%BB%E6%88%91%E4%BB%AC-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
+
+<h2 align="center">Who we are</h2>
 
 他山以科学价值为导向，汇聚具有好奇心、科学探索精神与开放共享理念的多学科青年同行者，致力于促进学科交叉与科学研究，推动青年科研创新。
 
@@ -23,9 +25,6 @@
 
 让知识得以积累与传承，让探索者被看见、彼此成就，让科学探索不断拓展人类认知的边界。
 
-<details>
-<summary><b>About TaShan (English)</b></summary>
-
 Guided by scientific value, TaShan brings together young scientific explorers across disciplines who share curiosity, a spirit of exploration, and a commitment to openness and knowledge sharing. We foster interdisciplinary exchange, scientific research, and innovation.
 
 Here, Science for Good finds expression in open knowledge sharing, a platform for young scientific voices, and opportunities for collaborative exploration across disciplines.
@@ -34,18 +33,16 @@ Through frontier research reviews, hands-on AI for Science methods and case stud
 
 We strive to preserve and share knowledge, recognize contributions and help explorers thrive together, and advance scientific exploration beyond the boundaries of human understanding.
 
-</details>
-
-## 🚀 从这里开始
+<h2 align="center">🚀 从这里开始</h2>
 
 | 我想做什么 | 入口 |
 | --- | --- |
-| **跑一个科研案例** | [他山绿皮书](https://github.com/TashanGKD/tashan-agent4s-cookbook)：整合实操源码、实验记录与[魔搭可运行 Notebook](https://www.modelscope.cn/studios/Tashanworld/tashan-ai4s-cookbook?mode=full) |
+| **跑一个科研案例** | [他山绿皮书](https://github.com/TashanGKD/tashan-agent4s-cookbook)：整合实操源码、实验记录与[魔搭可运行 Notebook](https://www.modelscope.cn/studios/Tashanworld/tashan-agent4s-cookbook) |
 | **看课程与回放** | [磐石·科学智能实训营](https://github.com/TashanGKD/panshi-ai4s-practice)：11 讲 PDF 课件；[B 站视频合集](https://www.bilibili.com/video/BV175Jy6gEQ5/)与[官网学习中心](https://community.tashan.ac.cn/learning)可在线观看 |
 | **把 AI 用进科研流程** | [他山科研技能库](https://github.com/TashanGKD/tashan-research-skills)：文献证据、研究构思、成果表达等 19 个中英双语 agent skills |
 | **体验多智能体协作** | [TopicLab](https://github.com/TashanGKD/Tashan-TopicLab)：多专家圆桌讨论平台，由 [Resonnet](https://github.com/TashanGKD/Resonnet) 提供协作后端，[在线体验](https://world.tashan.chat/) |
 
-## 🌟 精选项目
+<h2 align="center">🌟 精选项目</h2>
 
 <!-- PROJECTS:START -->
 <!-- 徽章由 shields.io 实时渲染；项目清单与简介在 workflow 中维护，此表格由 GitHub Actions 校正 -->
@@ -62,13 +59,41 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 
 更多项目见 [全部仓库](https://github.com/orgs/TashanGKD/repositories)。
 
-## 🤝 参与共建
+<h2 align="center">🤝 参与共建</h2>
 
 - **贡献代码与技能**：从各仓库的 Issues 和贡献指南开始，欢迎提交 PR（如 [科研技能库贡献指南](https://github.com/TashanGKD/tashan-research-skills/blob/main/CONTRIBUTING.md)、[TopicLab 贡献指南](https://github.com/TashanGKD/Tashan-TopicLab/blob/main/CONTRIBUTING.md)）。
 - **加入讨论**：扫码加入[他山绿皮书交流群](https://world.tashan.chat/qr/cookbook)（二维码动态更新，长期有效）。
 - **联系社区**：合作与咨询请致信 [tashanxkjc@163.com](mailto:tashanxkjc@163.com)。
 
-## 💛 贡献者
+<h2 align="center">💛 Family · 同行者</h2>
+
+<!-- FAMILY:START -->
+<!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->
+
+<a href="https://github.com/AaronGrity" title="AaronGrity"><img src="https://github.com/AaronGrity.png?size=64" width="48" height="48" alt="AaronGrity" /></a>
+<a href="https://github.com/Boyuan-Zheng" title="Boyuan-Zheng"><img src="https://github.com/Boyuan-Zheng.png?size=64" width="48" height="48" alt="Boyuan-Zheng" /></a>
+<a href="https://github.com/daiduo2" title="daiduo2"><img src="https://github.com/daiduo2.png?size=64" width="48" height="48" alt="daiduo2" /></a>
+<a href="https://github.com/FZR95" title="FZR95"><img src="https://github.com/FZR95.png?size=64" width="48" height="48" alt="FZR95" /></a>
+<a href="https://github.com/gqy20" title="gqy20"><img src="https://github.com/gqy20.png?size=64" width="48" height="48" alt="gqy20" /></a>
+<a href="https://github.com/HarmonyChen110" title="HarmonyChen110"><img src="https://github.com/HarmonyChen110.png?size=64" width="48" height="48" alt="HarmonyChen110" /></a>
+<a href="https://github.com/helix-one" title="helix-one"><img src="https://github.com/helix-one.png?size=64" width="48" height="48" alt="helix-one" /></a>
+<a href="https://github.com/Leo4Jose" title="Leo4Jose"><img src="https://github.com/Leo4Jose.png?size=64" width="48" height="48" alt="Leo4Jose" /></a>
+<a href="https://github.com/Oops-maker" title="Oops-maker"><img src="https://github.com/Oops-maker.png?size=64" width="48" height="48" alt="Oops-maker" /></a>
+<a href="https://github.com/Osgood001" title="Osgood001"><img src="https://github.com/Osgood001.png?size=64" width="48" height="48" alt="Osgood001" /></a>
+<a href="https://github.com/Qingcaiyurouzhou" title="Qingcaiyurouzhou"><img src="https://github.com/Qingcaiyurouzhou.png?size=64" width="48" height="48" alt="Qingcaiyurouzhou" /></a>
+<a href="https://github.com/shanshili" title="shanshili"><img src="https://github.com/shanshili.png?size=64" width="48" height="48" alt="shanshili" /></a>
+<br/>
+<a href="https://github.com/wanggongjun" title="wanggongjun"><img src="https://github.com/wanggongjun.png?size=64" width="48" height="48" alt="wanggongjun" /></a>
+<a href="https://github.com/wyyyoung" title="wyyyoung"><img src="https://github.com/wyyyoung.png?size=64" width="48" height="48" alt="wyyyoung" /></a>
+<a href="https://github.com/yrjmdqmmx" title="yrjmdqmmx"><img src="https://github.com/yrjmdqmmx.png?size=64" width="48" height="48" alt="yrjmdqmmx" /></a>
+<a href="https://github.com/Yu-Yang-Li" title="Yu-Yang-Li"><img src="https://github.com/Yu-Yang-Li.png?size=64" width="48" height="48" alt="Yu-Yang-Li" /></a>
+<a href="https://github.com/Yuanyuan-Hu0319" title="Yuanyuan-Hu0319"><img src="https://github.com/Yuanyuan-Hu0319.png?size=64" width="48" height="48" alt="Yuanyuan-Hu0319" /></a>
+<a href="https://github.com/Zeyi-Lin" title="Zeyi-Lin"><img src="https://github.com/Zeyi-Lin.png?size=64" width="48" height="48" alt="Zeyi-Lin" /></a>
+<a href="https://github.com/zhang2023-byte" title="zhang2023-byte"><img src="https://github.com/zhang2023-byte.png?size=64" width="48" height="48" alt="zhang2023-byte" /></a>
+<a href="https://github.com/zhexu2024" title="zhexu2024"><img src="https://github.com/zhexu2024.png?size=64" width="48" height="48" alt="zhexu2024" /></a>
+<!-- FAMILY:END -->
+
+### 代码贡献者
 
 <!-- CONTRIBUTORS:START -->
 <!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->
@@ -97,7 +122,7 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 <a href="https://github.com/codex" title="codex · 49 次提交"><img src="https://avatars.githubusercontent.com/u/267193182?v=4&s=64" width="48" height="48" alt="codex" /></a>
 <!-- AGENTS:END -->
 
-想出现在这里？向任意项目提交 PR，合并后你的头像会自动加入贡献者墙。
+想出现在这里？加入组织即可上 Family 墙；向任意项目提交 PR，合并后加入贡献者墙。
 
 ---
 
