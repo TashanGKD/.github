@@ -70,25 +70,29 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 
 ## 💛 贡献者
 
-感谢每一位参与他山开源项目的同行者。
+感谢每一位参与他山开源项目的同行者。头像墙汇总组织全部公开仓库的贡献者，每日自动更新。
 
-**[Tashan-TopicLab](https://github.com/TashanGKD/Tashan-TopicLab)**
+<!-- CONTRIBUTORS:START -->
+<!-- 头像墙由 GitHub Actions 汇总组织全部公开仓库的贡献者生成，请勿手动编辑 -->
 
-<a href="https://github.com/TashanGKD/Tashan-TopicLab/graphs/contributors"><img src="https://contrib.rocks/image?repo=TashanGKD/Tashan-TopicLab" alt="TopicLab 贡献者" /></a>
+<a href="https://github.com/FZR95" title="FZR95"><img src="https://avatars.githubusercontent.com/u/42663193?v=4&s=64" width="48" height="48" alt="FZR95" /></a>
+<a href="https://github.com/Yu-Yang-Li" title="Yu-Yang-Li"><img src="https://avatars.githubusercontent.com/u/113218777?v=4&s=64" width="48" height="48" alt="Yu-Yang-Li" /></a>
+<a href="https://github.com/gqy20" title="gqy20"><img src="https://avatars.githubusercontent.com/u/150650455?v=4&s=64" width="48" height="48" alt="gqy20" /></a>
+<a href="https://github.com/Boyuan-Zheng" title="Boyuan-Zheng"><img src="https://avatars.githubusercontent.com/u/200292378?v=4&s=64" width="48" height="48" alt="Boyuan-Zheng" /></a>
+<a href="https://github.com/codex" title="codex"><img src="https://avatars.githubusercontent.com/u/267193182?v=4&s=64" width="48" height="48" alt="codex" /></a>
+<a href="https://github.com/zhang2023-byte" title="zhang2023-byte"><img src="https://avatars.githubusercontent.com/u/136783900?v=4&s=64" width="48" height="48" alt="zhang2023-byte" /></a>
+<a href="https://github.com/daiduo2" title="daiduo2"><img src="https://avatars.githubusercontent.com/u/217435942?v=4&s=64" width="48" height="48" alt="daiduo2" /></a>
+<a href="https://github.com/wanggongjun" title="wanggongjun"><img src="https://avatars.githubusercontent.com/u/243345932?v=4&s=64" width="48" height="48" alt="wanggongjun" /></a>
+<a href="https://github.com/Gunselheli" title="Gunselheli"><img src="https://avatars.githubusercontent.com/u/125200242?v=4&s=64" width="48" height="48" alt="Gunselheli" /></a>
+<a href="https://github.com/yrjmdqmmx" title="yrjmdqmmx"><img src="https://avatars.githubusercontent.com/u/177990668?v=4&s=64" width="48" height="48" alt="yrjmdqmmx" /></a>
+<a href="https://github.com/Zeyi-Lin" title="Zeyi-Lin"><img src="https://avatars.githubusercontent.com/u/58305964?v=4&s=64" width="48" height="48" alt="Zeyi-Lin" /></a>
+<a href="https://github.com/16571" title="16571"><img src="https://avatars.githubusercontent.com/u/234746169?v=4&s=64" width="48" height="48" alt="16571" /></a>
+<br/>
+<a href="https://github.com/gqy22" title="gqy22"><img src="https://avatars.githubusercontent.com/u/220884552?v=4&s=64" width="48" height="48" alt="gqy22" /></a>
+<a href="https://github.com/Oops-maker" title="Oops-maker"><img src="https://avatars.githubusercontent.com/u/117725611?v=4&s=64" width="48" height="48" alt="Oops-maker" /></a>
+<!-- CONTRIBUTORS:END -->
 
-**[Resonnet](https://github.com/TashanGKD/Resonnet)**
-
-<a href="https://github.com/TashanGKD/Resonnet/graphs/contributors"><img src="https://contrib.rocks/image?repo=TashanGKD/Resonnet" alt="Resonnet 贡献者" /></a>
-
-**[tashan-research-skills](https://github.com/TashanGKD/tashan-research-skills)**
-
-<a href="https://github.com/TashanGKD/tashan-research-skills/graphs/contributors"><img src="https://contrib.rocks/image?repo=TashanGKD/tashan-research-skills" alt="科研技能库贡献者" /></a>
-
-**[tashan-agent4s-cookbook](https://github.com/TashanGKD/tashan-agent4s-cookbook)**
-
-<a href="https://github.com/TashanGKD/tashan-agent4s-cookbook/graphs/contributors"><img src="https://contrib.rocks/image?repo=TashanGKD/tashan-agent4s-cookbook" alt="他山绿皮书贡献者" /></a>
-
-想出现在这里？从任意项目的 Issue 或 PR 开始，你的头像会自动加入对应项目的贡献者墙。
+想出现在这里？向任意项目提交 PR，合并后你的头像会自动加入贡献者墙。
 
 ---
 

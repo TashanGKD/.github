@@ -74,6 +74,14 @@ jobs:
             fs.writeFileSync(readmePath, updated);
             core.info(`Refreshed ${projects.length} projects`);
 
+      - name: Rebuild organization contributor wall
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const updateContributors = require('./.github/scripts/update-contributors.js');
+            await updateContributors({ github, core });
+
       - name: Commit changes
         run: |
           git config --local user.email "action@github.com"
@@ -82,7 +90,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "chore: refresh featured project stats"
+            git commit -m "chore: refresh profile stats and contributors"
             for attempt in 1 2 3; do
               if git push; then break; fi
               echo "push failed, retry $attempt"
