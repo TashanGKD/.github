@@ -1,0 +1,92 @@
+name: Update organization profile
+
+on:
+  schedule:
+    - cron: '0 18 * * *'
+  workflow_dispatch: {}
+  push:
+    branches: [ main ]
+    paths:
+      - '.github/workflows/update-profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tashan-profile-write
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh featured project stats
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const projects = [
+              { repo: 'tashan-agent4s-cookbook', intro: '他山绿皮书｜科学智能实战手册，跨领域实操源码与可运行 Notebook', link: '[魔搭运行](https://www.modelscope.cn/studios/Tashanworld/tashan-ai4s-cookbook?mode=full)' },
+              { repo: 'panshi-ai4s-practice', intro: '磐石·科学智能实训营 11 讲课件与课程设计理念', link: '[视频合集](https://www.bilibili.com/video/BV175Jy6gEQ5/)' },
+              { repo: 'tashan-research-skills', intro: '面向科研场景的中英双语 agent 技能库：文献综述、证据核查、写作、幻灯片与科研制图', link: '[贡献指南](https://github.com/TashanGKD/tashan-research-skills/blob/main/CONTRIBUTING.md)' },
+              { repo: 'Tashan-TopicLab', intro: 'AI 驱动的多专家圆桌讨论平台：话题工作区、多轮自主讨论与 @专家 交互', link: '[他山世界](https://world.tashan.chat/)' },
+              { repo: 'Resonnet', intro: '多智能体认知对齐与受控协作后端', link: '[文档](https://github.com/TashanGKD/Resonnet/tree/main/docs)' },
+              { repo: 'TaShan-PaperChecker', intro: '论文引用合规检查：GB/T 7714 规则引擎，支持 UCAS 学位论文规范', link: '[在线使用](https://cite.tashan.chat)' },
+            ];
+
+            const rows = [];
+            for (const project of projects) {
+              const { data: repoInfo } = await github.rest.repos.get({ owner: 'TashanGKD', repo: project.repo });
+              const stars = repoInfo.stargazers_count;
+              const forks = repoInfo.forks_count;
+              const language = repoInfo.language || '—';
+              const stats = `⭐ ${stars} · ⑂ ${forks} · ${language}`;
+              rows.push(`| [${project.repo}](${repoInfo.html_url}) | ${project.intro} | ${stats} | ${project.link} |`);
+            }
+
+            const table = [
+              '| 项目 | 简介 | 数据 | 入口 |',
+              '| --- | --- | --- | --- |',
+              ...rows,
+            ].join('\n');
+
+            const fs = require('fs');
+            const readmePath = 'profile/README.md';
+            const readme = fs.readFileSync(readmePath, 'utf8');
+            const startMarker = '<!-- PROJECTS:START -->';
+            const endMarker = '<!-- PROJECTS:END -->';
+            const startIndex = readme.indexOf(startMarker);
+            const endIndex = readme.indexOf(endMarker);
+            if (startIndex === -1 || endIndex === -1) {
+              core.setFailed('PROJECTS markers not found in profile/README.md');
+              return;
+            }
+            const section = [
+              startMarker,
+              '<!-- 此表格由 GitHub Actions 自动刷新数据（stars / forks / 语言），项目清单与简介在 workflow 中维护 -->',
+              '',
+              table,
+              '',
+            ].join('\n');
+            const updated = readme.slice(0, startIndex) + section + readme.slice(endIndex);
+            fs.writeFileSync(readmePath, updated);
+            core.info(`Refreshed ${projects.length} projects`);
+
+      - name: Commit changes
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add profile/README.md
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: refresh featured project stats"
+            for attempt in 1 2 3; do
+              if git push; then break; fi
+              echo "push failed, retry $attempt"
+              sleep 5
+              git fetch origin main && git rebase origin/main || true
+            done
+          fi

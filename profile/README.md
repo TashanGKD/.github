@@ -9,7 +9,7 @@
 
 **For Scientific Exploring in the Age of AI**
 
-[官方网站](https://tashan.ac.cn/) · [学习中心](https://community.tashan.ac.cn/learning) · [他山世界](https://world.tashan.chat/) · [Bilibili](https://space.bilibili.com/1258930556) · [Email](mailto:tashanxkjc@163.com)
+<a href="https://tashan.ac.cn/"><img src="assets/icon-world.png" height="20" alt="官方网站" /></a>&ensp;[官方网站](https://tashan.ac.cn/)&emsp;<a href="https://community.tashan.ac.cn/learning"><img src="assets/icon-learning.png" height="20" alt="学习中心" /></a>&ensp;[学习中心](https://community.tashan.ac.cn/learning)&emsp;<a href="https://world.tashan.chat/"><img src="assets/icon-world.png" height="20" alt="他山世界" /></a>&ensp;[他山世界](https://world.tashan.chat/)&emsp;<a href="https://space.bilibili.com/1258930556"><img src="assets/icon-bilibili.png" height="20" alt="Bilibili" /></a>&ensp;[Bilibili](https://space.bilibili.com/1258930556)&emsp;✉️&ensp;[Email](mailto:tashanxkjc@163.com)
 
 </div>
 
@@ -47,6 +47,9 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 
 ## 🌟 精选项目
 
+<!-- PROJECTS:START -->
+<!-- 此表格由 GitHub Actions 自动刷新数据（stars / forks / 语言），项目清单与简介在 workflow 中维护 -->
+
 | 项目 | 简介 | 入口 |
 | --- | --- | --- |
 | [tashan-agent4s-cookbook](https://github.com/TashanGKD/tashan-agent4s-cookbook) | 他山绿皮书｜科学智能实战手册，跨领域实操源码与可运行 Notebook | [魔搭运行](https://www.modelscope.cn/studios/Tashanworld/tashan-ai4s-cookbook?mode=full) |
@@ -55,6 +58,8 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 | [Tashan-TopicLab](https://github.com/TashanGKD/Tashan-TopicLab) | AI 驱动的多专家圆桌讨论平台：话题工作区、多轮自主讨论与 @专家 交互 | [他山世界](https://world.tashan.chat/) |
 | [Resonnet](https://github.com/TashanGKD/Resonnet) | 多智能体认知对齐与受控协作后端 | [文档](https://github.com/TashanGKD/Resonnet/tree/main/docs) |
 | [TaShan-PaperChecker](https://github.com/TashanGKD/TaShan-PaperChecker) | 论文引用合规检查：GB/T 7714 规则引擎，支持 UCAS 学位论文规范 | [在线使用](https://cite.tashan.chat) |
+
+<!-- PROJECTS:END -->
 
 更多项目见 [全部仓库](https://github.com/orgs/TashanGKD/repositories)。
 
