@@ -23,7 +23,9 @@ module.exports = async function updateFamily({ github, core }) {
   } catch (error) {
     core.warning(`members API unavailable (${error.message}), using fallback list`);
   }
-  if (logins.length === 0) logins = FALLBACK_MEMBERS;
+  if (logins.length === 0) {
+    logins = FALLBACK_MEMBERS;
+  }
   logins = [...new Set(logins)].sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
 
   const cells = logins.map(
