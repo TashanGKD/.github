@@ -7,7 +7,7 @@
 
 ### 与科学探索者同行
 
-**For Scientific Exploring in the Age of AI**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1200&color=2C7376&center=true&vCenter=true&width=620&height=40&lines=For%20Scientific%20Exploring%20in%20the%20Age%20of%20AI;Welcome%20to%20TaShan" alt="For Scientific Exploring in the Age of AI" />
 
 <a href="https://tashan.ac.cn/"><img src="https://img.shields.io/badge/Official%20Website-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99-2c7376?style=for-the-badge" alt="官方网站" /></a>&emsp;<a href="https://community.tashan.ac.cn/learning"><img src="https://img.shields.io/badge/Learning-%E5%AD%A6%E4%B9%A0%E4%B8%AD%E5%BF%83-4fa8aa?style=for-the-badge" alt="学习中心" /></a>&emsp;<a href="https://world.tashan.chat/"><img src="https://img.shields.io/badge/Tashan%20World-%E4%BB%96%E5%B1%B1%E4%B8%96%E7%95%8C-1a1a1a?style=for-the-badge" alt="他山世界" /></a>&emsp;<a href="https://www.modelscope.cn/organization/Tashanworld"><img src="https://img.shields.io/badge/ModelScope-%E9%AD%94%E6%90%AD-624aff?style=for-the-badge" alt="魔搭主页" /></a>&emsp;<a href="https://space.bilibili.com/1258930556"><img src="https://img.shields.io/badge/Bilibili-B%E7%AB%99-ff69b4?style=for-the-badge&logo=bilibili&logoColor=white" alt="B站" /></a>&emsp;<a href="mailto:tashanxkjc@163.com"><img src="https://img.shields.io/badge/Email-%E8%81%94%E7%B3%BB%E6%88%91%E4%BB%AC-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
