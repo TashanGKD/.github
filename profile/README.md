@@ -109,7 +109,7 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 </div>
 <!-- FAMILY:END -->
 
-### 代码贡献者
+<h3 align="center">🧑‍💻 代码贡献者</h3>
 
 <!-- CONTRIBUTORS:START -->
 <!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->
@@ -134,7 +134,7 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 </div>
 <!-- CONTRIBUTORS:END -->
 
-### 🤖 智能体贡献者
+<h3 align="center">✨ 智能体贡献者</h3>
 
 <!-- AGENTS:START -->
 <!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->
