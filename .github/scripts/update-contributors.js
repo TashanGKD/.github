@@ -5,6 +5,15 @@ const README_PATH = 'profile/README.md';
 const START = '<!-- CONTRIBUTORS:START -->';
 const END = '<!-- CONTRIBUTORS:END -->';
 const BOT_PATTERN = /bot$|\[bot\]|^dependabot|^github-actions|^renovate|^actions-user$/i;
+const AGENT_LOGINS = new Set([
+  'codex',
+  'claude',
+  'claude-code',
+  'qwen',
+  'qwen-code',
+  'daiduo2',
+  'gqy22',
+]);
 
 module.exports = async function updateContributors({ github, core }) {
   const repos = await github.paginate(github.rest.repos.listForOrg, {
@@ -29,6 +38,7 @@ module.exports = async function updateContributors({ github, core }) {
     }
     for (const contributor of contributors) {
       if (!contributor.login || contributor.type === 'Bot' || BOT_PATTERN.test(contributor.login)) continue;
+      if (AGENT_LOGINS.has(contributor.login.toLowerCase())) continue;
       const existing = totals.get(contributor.login);
       if (existing) {
         existing.contributions += contributor.contributions;
