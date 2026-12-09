@@ -70,10 +70,8 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 
 ## 💛 贡献者
 
-感谢每一位参与他山开源项目的同行者。头像墙汇总组织全部公开仓库的贡献者，每日自动更新。
-
 <!-- CONTRIBUTORS:START -->
-<!-- 头像墙由 GitHub Actions 汇总组织全部公开仓库的贡献者生成，请勿手动编辑 -->
+<!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->
 
 <a href="https://github.com/FZR95" title="FZR95"><img src="https://avatars.githubusercontent.com/u/42663193?v=4&s=64" width="48" height="48" alt="FZR95" /></a>
 <a href="https://github.com/Yu-Yang-Li" title="Yu-Yang-Li"><img src="https://avatars.githubusercontent.com/u/113218777?v=4&s=64" width="48" height="48" alt="Yu-Yang-Li" /></a>
@@ -87,6 +85,16 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 <a href="https://github.com/16571" title="16571"><img src="https://avatars.githubusercontent.com/u/234746169?v=4&s=64" width="48" height="48" alt="16571" /></a>
 <a href="https://github.com/Oops-maker" title="Oops-maker"><img src="https://avatars.githubusercontent.com/u/117725611?v=4&s=64" width="48" height="48" alt="Oops-maker" /></a>
 <!-- CONTRIBUTORS:END -->
+
+### 🤖 智能体贡献者
+
+<!-- AGENTS:START -->
+<!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->
+
+<a href="https://github.com/codex" title="codex · 49 次提交"><img src="https://avatars.githubusercontent.com/u/267193182?v=4&s=64" width="48" height="48" alt="codex" /></a>
+<a href="https://github.com/daiduo2" title="daiduo2 · 15 次提交"><img src="https://avatars.githubusercontent.com/u/217435942?v=4&s=64" width="48" height="48" alt="daiduo2" /></a>
+<a href="https://github.com/gqy22" title="gqy22 · 1 次提交"><img src="https://avatars.githubusercontent.com/u/220884552?v=4&s=64" width="48" height="48" alt="gqy22" /></a>
+<!-- AGENTS:END -->
 
 想出现在这里？向任意项目提交 PR，合并后你的头像会自动加入贡献者墙。
 

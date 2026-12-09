@@ -4,6 +4,8 @@ const ORG = 'TashanGKD';
 const README_PATH = 'profile/README.md';
 const START = '<!-- CONTRIBUTORS:START -->';
 const END = '<!-- CONTRIBUTORS:END -->';
+const AGENT_START = '<!-- AGENTS:START -->';
+const AGENT_END = '<!-- AGENTS:END -->';
 const BOT_PATTERN = /bot$|\[bot\]|^dependabot|^github-actions|^renovate|^actions-user$/i;
 const AGENT_LOGINS = new Set([
   'codex',
@@ -23,6 +25,7 @@ module.exports = async function updateContributors({ github, core }) {
   });
 
   const totals = new Map();
+  const agentTotals = new Map();
   for (const repo of repos) {
     if (repo.fork || repo.archived) continue;
     let contributors = [];
@@ -38,12 +41,12 @@ module.exports = async function updateContributors({ github, core }) {
     }
     for (const contributor of contributors) {
       if (!contributor.login || contributor.type === 'Bot' || BOT_PATTERN.test(contributor.login)) continue;
-      if (AGENT_LOGINS.has(contributor.login.toLowerCase())) continue;
-      const existing = totals.get(contributor.login);
+      const bucket = AGENT_LOGINS.has(contributor.login.toLowerCase()) ? agentTotals : totals;
+      const existing = bucket.get(contributor.login);
       if (existing) {
         existing.contributions += contributor.contributions;
       } else {
-        totals.set(contributor.login, {
+        bucket.set(contributor.login, {
           login: contributor.login,
           avatarUrl: contributor.avatar_url,
           htmlUrl: contributor.html_url,
@@ -53,33 +56,38 @@ module.exports = async function updateContributors({ github, core }) {
     }
   }
 
-  const sorted = [...totals.values()].sort((a, b) => b.contributions - a.contributions);
-  const cells = sorted.map(
-    (person) =>
-      `<a href="${person.htmlUrl}" title="${person.login}"><img src="${person.avatarUrl}&s=64" width="48" height="48" alt="${person.login}" /></a>`
-  );
-
-  const rows = [];
-  for (let index = 0; index < cells.length; index += 12) {
-    rows.push(cells.slice(index, index + 12).join('\n'));
+  function buildWall(bucket, withCount) {
+    const sorted = [...bucket.values()].sort((a, b) => b.contributions - a.contributions);
+    const cells = sorted.map((person) => {
+      const title = withCount ? `${person.login} · ${person.contributions} 次提交` : person.login;
+      return `<a href="${person.htmlUrl}" title="${title}"><img src="${person.avatarUrl}&s=64" width="48" height="48" alt="${person.login}" /></a>`;
+    });
+    const rows = [];
+    for (let index = 0; index < cells.length; index += 12) {
+      rows.push(cells.slice(index, index + 12).join('\n'));
+    }
+    return { wall: rows.join('\n<br/>\n'), count: sorted.length };
   }
-  const wall = rows.join('\n<br/>\n');
 
-  const section = [
-    START,
-    '<!-- 头像墙由 GitHub Actions 汇总组织全部公开仓库的贡献者生成，请勿手动编辑 -->',
-    '',
-    wall,
-    '',
-  ].join('\n');
-
-  const readme = fs.readFileSync(README_PATH, 'utf8');
-  const startIndex = readme.indexOf(START);
-  const endIndex = readme.indexOf(END);
-  if (startIndex === -1 || endIndex === -1) {
-    core.setFailed('CONTRIBUTORS markers not found in profile/README.md');
-    return;
+  function replaceSection(readme, startMarker, endMarker, body) {
+    const startIndex = readme.indexOf(startMarker);
+    const endIndex = readme.indexOf(endMarker);
+    if (startIndex === -1 || endIndex === -1) {
+      core.setFailed(`${startMarker} markers not found in ${README_PATH}`);
+      return null;
+    }
+    const section = [startMarker, '<!-- 此部分由 GitHub Actions 自动生成，请勿手动编辑 -->', '', body, ''].join('\n');
+    return readme.slice(0, startIndex) + section + readme.slice(endIndex);
   }
-  fs.writeFileSync(README_PATH, readme.slice(0, startIndex) + section + readme.slice(endIndex));
-  core.info(`Contributor wall updated: ${sorted.length} people from ${repos.length} repos`);
+
+  const humans = buildWall(totals, false);
+  const agents = buildWall(agentTotals, true);
+
+  let readme = fs.readFileSync(README_PATH, 'utf8');
+  readme = replaceSection(readme, START, END, humans.wall);
+  if (readme === null) return;
+  readme = replaceSection(readme, AGENT_START, AGENT_END, agents.wall);
+  if (readme === null) return;
+  fs.writeFileSync(README_PATH, readme);
+  core.info(`Contributor walls updated: ${humans.count} humans, ${agents.count} agents from ${repos.length} repos`);
 };
