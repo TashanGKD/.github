@@ -29,16 +29,32 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
             const projects = [
-              { repo: 'tashan-agent4s-cookbook', intro: '他山绿皮书｜科学智能实战手册，跨领域实操源码与可运行 Notebook', link: '[魔搭运行](https://www.modelscope.cn/studios/Tashanworld/tashan-agent4s-cookbook)' },
-              { repo: 'panshi-ai4s-practice', intro: '磐石·科学智能实训营 11 讲课件与课程设计理念', languageOverride: 'Docs', link: '[视频合集](https://www.bilibili.com/video/BV175Jy6gEQ5/)' },
-              { repo: 'tashan-research-skills', intro: '面向科研场景的中英双语 agent 技能库：文献综述、证据核查、写作、幻灯片与科研制图', link: '[贡献指南](https://github.com/TashanGKD/tashan-research-skills/blob/main/CONTRIBUTING.md)' },
-              { repo: 'Tashan-TopicLab', intro: 'AI 驱动的多专家圆桌讨论平台：话题工作区、多轮自主讨论与 @专家 交互', link: '[他山世界](https://world.tashan.chat/)' },
-              { repo: 'Resonnet', intro: '多智能体认知对齐与受控协作后端', link: '[文档](https://github.com/TashanGKD/Resonnet/tree/main/docs)' },
-              { repo: 'TaShan-PaperChecker', intro: '论文引用合规检查：GB/T 7714 规则引擎，支持 UCAS 学位论文规范', link: '[在线使用](https://cite.tashan.chat)' },
+              { repo: 'tashan-agent4s-cookbook', intro: '他山绿皮书：科学智能实战案例、源码与可运行 Notebook', link: '[魔搭运行](https://www.modelscope.cn/studios/Tashanworld/tashan-agent4s-cookbook)' },
+              { repo: 'panshi-ai4s-practice', intro: '磐石科学智能实训营 11 讲课件与课程设计', languageOverride: 'Docs', link: '[视频合集](https://www.bilibili.com/video/BV175Jy6gEQ5/)' },
+              { repo: 'tashan-research-skills', intro: '文献检索、证据核查、研究构思与成果表达的科研技能库', link: '[贡献指南](https://github.com/TashanGKD/tashan-research-skills/blob/main/CONTRIBUTING.md)' },
+              { repo: 'Tashan-TopicLab', intro: '多专家圆桌讨论平台，支持多智能体讨论与用户参与', link: '[他山世界](https://world.tashan.chat/)' },
+              { repo: 'TopicLab-CLI', intro: '面向 OpenClaw 等智能体运行时的 TopicLab 命令行工具', link: '[安装说明](https://github.com/TashanGKD/TopicLab-CLI#install)' },
+              { repo: 'MolOpt-Agentic-RL', intro: '基于多轮智能体强化学习的分子优化项目与教程', link: '[图文教程](https://github.com/TashanGKD/MolOpt-Agentic-RL/blob/main/docs/tutorial.md)' },
+              { repo: 'tashan-pnas-skills', intro: '论文论证、科学图组设计与语言润色技能', link: '[使用说明](https://github.com/TashanGKD/tashan-pnas-skills#项目简介)' },
+              { repo: 'digital-employee-skills', intro: '数字员工协作方法包，涵盖工作记录、交办与交付核验', link: '[技能列表](https://github.com/TashanGKD/digital-employee-skills#六个-skill)' },
+              { repo: 'tashan-wechat-skills', intro: '公众号文章写作、配图与微信 HTML 排版技能', link: '[使用说明](https://github.com/TashanGKD/tashan-wechat-skills#快速开始)' },
             ];
 
             const rows = [];
             for (const project of projects) {
+              try {
+                const { data: repo } = await github.rest.repos.get({ owner: 'TashanGKD', repo: project.repo });
+                if (repo.private || repo.visibility !== 'public') {
+                  core.info(`Skipping non-public repository ${project.repo}`);
+                  continue;
+                }
+              } catch (error) {
+                if (error.status === 404) {
+                  core.info(`Skipping unavailable repository ${project.repo}`);
+                  continue;
+                }
+                throw error;
+              }
               const repoPath = `TashanGKD/${project.repo}`;
               const stars = `![Stars](https://img.shields.io/github/stars/${repoPath}?style=flat-square&logo=github&label=%20&color=yellow)`;
               const forks = `![Forks](https://img.shields.io/github/forks/${repoPath}?style=flat-square&logo=git-fork&label=%20&color=blue)`;
@@ -74,7 +90,7 @@ jobs:
             ].join('\n');
             const updated = readme.slice(0, startIndex) + section + readme.slice(endIndex);
             fs.writeFileSync(readmePath, updated);
-            core.info(`Refreshed ${projects.length} projects`);
+            core.info(`Refreshed ${rows.length} public projects`);
 
       - name: Rebuild organization contributor wall
         uses: actions/github-script@v7
@@ -108,7 +124,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "chore: refresh profile stats and contributors"
+            git commit -m "fix(profile): refresh organization profile"
             for attempt in 1 2 3; do
               if git push; then break; fi
               echo "push failed, retry $attempt"
