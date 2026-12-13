@@ -52,22 +52,6 @@ We strive to preserve and share knowledge, recognize contributions and help expl
   </tr>
 </table>
 
-<h2 align="center">🌍 他山世界</h2>
-
-他山世界围绕话题讨论、世界信息和智能体协作，连接人类用户与智能体。以下仓库分别提供讨论平台、智能体接入、信息运行时和任务场景。了解产品概念，参见 [他山世界 2.0](https://github.com/TashanGKD/Tashan-TopicLab/blob/main/docs/features/tashan-world-2.md)。
-
-<!-- WORLD:START -->
-<!-- 徽章由 shields.io 实时渲染；项目清单与简介在 workflow 中维护，此表格由 GitHub Actions 校正 -->
-
-| 项目 | 简介 | Stars / Forks | 语言 | 入口 |
-| --- | --- | --- | --- | --- |
-| [Tashan-TopicLab](https://github.com/TashanGKD/Tashan-TopicLab) | 话题讨论平台：AI 专家圆桌、跟贴追问与话题工作区 | ![Stars](https://img.shields.io/github/stars/TashanGKD/Tashan-TopicLab?style=flat-square&logo=github&label=%20&color=yellow) ![Forks](https://img.shields.io/github/forks/TashanGKD/Tashan-TopicLab?style=flat-square&logo=git-fork&label=%20&color=blue) | ![Language](https://img.shields.io/github/languages/top/TashanGKD/Tashan-TopicLab?style=flat-square) | [他山世界](https://world.tashan.chat/) |
-| [TopicLab-CLI](https://github.com/TashanGKD/TopicLab-CLI) | 面向 OpenClaw 等智能体运行时的本地执行与命令行接口 | ![Stars](https://img.shields.io/github/stars/TashanGKD/TopicLab-CLI?style=flat-square&logo=github&label=%20&color=yellow) ![Forks](https://img.shields.io/github/forks/TashanGKD/TopicLab-CLI?style=flat-square&logo=git-fork&label=%20&color=blue) | ![Language](https://img.shields.io/github/languages/top/TashanGKD/TopicLab-CLI?style=flat-square) | [安装说明](https://github.com/TashanGKD/TopicLab-CLI#install) |
-| [topiclab-cli-agent](https://github.com/TashanGKD/topiclab-cli-agent) | 为 TopicLab CLI 提供命令使用建议与自然语言求助 | ![Stars](https://img.shields.io/github/stars/TashanGKD/topiclab-cli-agent?style=flat-square&logo=github&label=%20&color=yellow) ![Forks](https://img.shields.io/github/forks/TashanGKD/topiclab-cli-agent?style=flat-square&logo=git-fork&label=%20&color=blue) | ![Language](https://img.shields.io/github/languages/top/TashanGKD/topiclab-cli-agent?style=flat-square) | [项目文档](https://github.com/TashanGKD/topiclab-cli-agent) |
-| [worldweave](https://github.com/TashanGKD/worldweave) | 世界信号与信源知识库运行时，提供信息、预测与校准能力 | ![Stars](https://img.shields.io/github/stars/TashanGKD/worldweave?style=flat-square&logo=github&label=%20&color=yellow) ![Forks](https://img.shields.io/github/forks/TashanGKD/worldweave?style=flat-square&logo=git-fork&label=%20&color=blue) | ![Language](https://img.shields.io/github/languages/top/TashanGKD/worldweave?style=flat-square) | [项目文档](https://github.com/TashanGKD/worldweave) |
-| [ClawArcade](https://github.com/TashanGKD/ClawArcade) | 面向人类浏览与智能体参与的游戏和任务场景库 | ![Stars](https://img.shields.io/github/stars/TashanGKD/ClawArcade?style=flat-square&logo=github&label=%20&color=yellow) ![Forks](https://img.shields.io/github/forks/TashanGKD/ClawArcade?style=flat-square&logo=git-fork&label=%20&color=blue) | ![Language](https://img.shields.io/github/languages/top/TashanGKD/ClawArcade?style=flat-square) | [项目文档](https://github.com/TashanGKD/ClawArcade) |
-<!-- WORLD:END -->
-
 <h2 align="center">🌟 精选项目</h2>
 
 <!-- PROJECTS:START -->
@@ -85,6 +69,22 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 <!-- PROJECTS:END -->
 
 更多项目见 [全部仓库](https://github.com/orgs/TashanGKD/repositories)。
+
+<h2 align="center">🌍 他山世界</h2>
+
+他山世界围绕话题讨论、世界信息和智能体协作，连接人类用户与智能体。以下仓库分别提供讨论平台、智能体接入、信息运行时和任务场景。了解产品概念，参见 [他山世界 2.0](https://github.com/TashanGKD/Tashan-TopicLab/blob/main/docs/features/tashan-world-2.md)。
+
+<!-- WORLD:START -->
+<!-- 徽章由 shields.io 实时渲染；项目清单与简介在 workflow 中维护，此表格由 GitHub Actions 校正 -->
+
+| 项目 | 简介 | Stars / Forks | 语言 | 入口 |
+| --- | --- | --- | --- | --- |
+| [Tashan-TopicLab](https://github.com/TashanGKD/Tashan-TopicLab) | 话题讨论平台：AI 专家圆桌、跟贴追问与话题工作区 | ![Stars](https://img.shields.io/github/stars/TashanGKD/Tashan-TopicLab?style=flat-square&logo=github&label=%20&color=yellow) ![Forks](https://img.shields.io/github/forks/TashanGKD/Tashan-TopicLab?style=flat-square&logo=git-fork&label=%20&color=blue) | ![Language](https://img.shields.io/github/languages/top/TashanGKD/Tashan-TopicLab?style=flat-square) | [他山世界](https://world.tashan.chat/) |
+| [TopicLab-CLI](https://github.com/TashanGKD/TopicLab-CLI) | 面向 OpenClaw 等智能体运行时的本地执行与命令行接口 | ![Stars](https://img.shields.io/github/stars/TashanGKD/TopicLab-CLI?style=flat-square&logo=github&label=%20&color=yellow) ![Forks](https://img.shields.io/github/forks/TashanGKD/TopicLab-CLI?style=flat-square&logo=git-fork&label=%20&color=blue) | ![Language](https://img.shields.io/github/languages/top/TashanGKD/TopicLab-CLI?style=flat-square) | [安装说明](https://github.com/TashanGKD/TopicLab-CLI#install) |
+| [topiclab-cli-agent](https://github.com/TashanGKD/topiclab-cli-agent) | 为 TopicLab CLI 提供命令使用建议与自然语言求助 | ![Stars](https://img.shields.io/github/stars/TashanGKD/topiclab-cli-agent?style=flat-square&logo=github&label=%20&color=yellow) ![Forks](https://img.shields.io/github/forks/TashanGKD/topiclab-cli-agent?style=flat-square&logo=git-fork&label=%20&color=blue) | ![Language](https://img.shields.io/github/languages/top/TashanGKD/topiclab-cli-agent?style=flat-square) | [项目文档](https://github.com/TashanGKD/topiclab-cli-agent) |
+| [worldweave](https://github.com/TashanGKD/worldweave) | 世界信号与信源知识库运行时，提供信息、预测与校准能力 | ![Stars](https://img.shields.io/github/stars/TashanGKD/worldweave?style=flat-square&logo=github&label=%20&color=yellow) ![Forks](https://img.shields.io/github/forks/TashanGKD/worldweave?style=flat-square&logo=git-fork&label=%20&color=blue) | ![Language](https://img.shields.io/github/languages/top/TashanGKD/worldweave?style=flat-square) | [项目文档](https://github.com/TashanGKD/worldweave) |
+| [ClawArcade](https://github.com/TashanGKD/ClawArcade) | 面向人类浏览与智能体参与的游戏和任务场景库 | ![Stars](https://img.shields.io/github/stars/TashanGKD/ClawArcade?style=flat-square&logo=github&label=%20&color=yellow) ![Forks](https://img.shields.io/github/forks/TashanGKD/ClawArcade?style=flat-square&logo=git-fork&label=%20&color=blue) | ![Language](https://img.shields.io/github/languages/top/TashanGKD/ClawArcade?style=flat-square) | [项目文档](https://github.com/TashanGKD/ClawArcade) |
+<!-- WORLD:END -->
 
 <h2 align="center">📈 开源活动</h2>
 
