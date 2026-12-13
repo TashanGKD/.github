@@ -32,65 +32,75 @@ jobs:
               { repo: 'tashan-agent4s-cookbook', intro: '他山绿皮书：科学智能实战案例、源码与可运行 Notebook', link: '[魔搭运行](https://www.modelscope.cn/studios/Tashanworld/tashan-agent4s-cookbook)' },
               { repo: 'panshi-ai4s-practice', intro: '磐石科学智能实训营 11 讲课件与课程设计', languageOverride: 'Docs', link: '[视频合集](https://www.bilibili.com/video/BV175Jy6gEQ5/)' },
               { repo: 'tashan-research-skills', intro: '文献检索、证据核查、研究构思与成果表达的科研技能库', link: '[贡献指南](https://github.com/TashanGKD/tashan-research-skills/blob/main/CONTRIBUTING.md)' },
-              { repo: 'Tashan-TopicLab', intro: '多专家圆桌讨论平台，支持多智能体讨论与用户参与', link: '[他山世界](https://world.tashan.chat/)' },
-              { repo: 'TopicLab-CLI', intro: '面向 OpenClaw 等智能体运行时的 TopicLab 命令行工具', link: '[安装说明](https://github.com/TashanGKD/TopicLab-CLI#install)' },
               { repo: 'MolOpt-Agentic-RL', intro: '基于多轮智能体强化学习的分子优化项目与教程', link: '[图文教程](https://github.com/TashanGKD/MolOpt-Agentic-RL/blob/main/docs/tutorial.md)' },
               { repo: 'tashan-pnas-skills', intro: '论文论证、科学图组设计与语言润色技能', link: '[使用说明](https://github.com/TashanGKD/tashan-pnas-skills#项目简介)' },
               { repo: 'digital-employee-skills', intro: '数字员工协作方法包，涵盖工作记录、交办与交付核验', link: '[技能列表](https://github.com/TashanGKD/digital-employee-skills#六个-skill)' },
               { repo: 'tashan-wechat-skills', intro: '公众号文章写作、配图与微信 HTML 排版技能', link: '[使用说明](https://github.com/TashanGKD/tashan-wechat-skills#快速开始)' },
             ];
 
-            const rows = [];
-            for (const project of projects) {
-              try {
-                const { data: repo } = await github.rest.repos.get({ owner: 'TashanGKD', repo: project.repo });
-                if (repo.private || repo.visibility !== 'public') {
-                  core.info(`Skipping non-public repository ${project.repo}`);
-                  continue;
-                }
-              } catch (error) {
-                if (error.status === 404) {
-                  core.info(`Skipping unavailable repository ${project.repo}`);
-                  continue;
-                }
-                throw error;
-              }
-              const repoPath = `TashanGKD/${project.repo}`;
-              const stars = `![Stars](https://img.shields.io/github/stars/${repoPath}?style=flat-square&logo=github&label=%20&color=yellow)`;
-              const forks = `![Forks](https://img.shields.io/github/forks/${repoPath}?style=flat-square&logo=git-fork&label=%20&color=blue)`;
-              const language = project.languageOverride
-                ? `![${project.languageOverride}](https://img.shields.io/badge/${project.languageOverride}-grey?style=flat-square)`
-                : `![Language](https://img.shields.io/github/languages/top/${repoPath}?style=flat-square)`;
-              rows.push(`| [${project.repo}](https://github.com/${repoPath}) | ${project.intro} | ${stars}${String.fromCharCode(160)}${forks} | ${language} | ${project.link} |`);
-            }
-
-            const table = [
-              '| 项目 | 简介 | Stars / Forks | 语言 | 入口 |',
-              '| --- | --- | --- | --- | --- |',
-              ...rows,
-            ].join('\n');
+            const worldProjects = [
+              { repo: 'Tashan-TopicLab', intro: '话题讨论平台：AI 专家圆桌、跟贴追问与话题工作区', link: '[他山世界](https://world.tashan.chat/)' },
+              { repo: 'TopicLab-CLI', intro: '面向 OpenClaw 等智能体运行时的本地执行与命令行接口', link: '[安装说明](https://github.com/TashanGKD/TopicLab-CLI#install)' },
+              { repo: 'topiclab-cli-agent', intro: '为 TopicLab CLI 提供命令使用建议与自然语言求助', link: '[项目文档](https://github.com/TashanGKD/topiclab-cli-agent)' },
+              { repo: 'worldweave', intro: '世界信号与信源知识库运行时，提供信息、预测与校准能力', link: '[项目文档](https://github.com/TashanGKD/worldweave)' },
+              { repo: 'ClawArcade', intro: '面向人类浏览与智能体参与的游戏和任务场景库', link: '[项目文档](https://github.com/TashanGKD/ClawArcade)' },
+            ];
 
             const fs = require('fs');
             const readmePath = 'profile/README.md';
-            const readme = fs.readFileSync(readmePath, 'utf8');
-            const startMarker = '<!-- PROJECTS:START -->';
-            const endMarker = '<!-- PROJECTS:END -->';
-            const startIndex = readme.indexOf(startMarker);
-            const endIndex = readme.indexOf(endMarker);
-            if (startIndex === -1 || endIndex === -1) {
-              core.setFailed('PROJECTS markers not found in profile/README.md');
-              return;
+            let readme = fs.readFileSync(readmePath, 'utf8');
+
+            async function renderSection(items, label) {
+              const rows = [];
+              for (const project of items) {
+                try {
+                  const { data: repo } = await github.rest.repos.get({ owner: 'TashanGKD', repo: project.repo });
+                  if (repo.private || repo.visibility !== 'public') {
+                    core.info(`Skipping non-public repository ${project.repo}`);
+                    continue;
+                  }
+                } catch (error) {
+                  if (error.status === 404) {
+                    core.info(`Skipping unavailable repository ${project.repo}`);
+                    continue;
+                  }
+                  throw error;
+                }
+                const repoPath = `TashanGKD/${project.repo}`;
+                const stars = `![Stars](https://img.shields.io/github/stars/${repoPath}?style=flat-square&logo=github&label=%20&color=yellow)`;
+                const forks = `![Forks](https://img.shields.io/github/forks/${repoPath}?style=flat-square&logo=git-fork&label=%20&color=blue)`;
+                const language = project.languageOverride
+                  ? `![${project.languageOverride}](https://img.shields.io/badge/${project.languageOverride}-grey?style=flat-square)`
+                  : `![Language](https://img.shields.io/github/languages/top/${repoPath}?style=flat-square)`;
+                rows.push(`| [${project.repo}](https://github.com/${repoPath}) | ${project.intro} | ${stars}${String.fromCharCode(160)}${forks} | ${language} | ${project.link} |`);
+              }
+              core.info(`Refreshed ${rows.length} public projects in ${label}`);
+              return [
+                '<!-- 徽章由 shields.io 实时渲染；项目清单与简介在 workflow 中维护，此表格由 GitHub Actions 校正 -->',
+                '',
+                '| 项目 | 简介 | Stars / Forks | 语言 | 入口 |',
+                '| --- | --- | --- | --- | --- |',
+                ...rows,
+                '',
+              ].join('\n');
             }
-            const section = [
-              startMarker,
-              '<!-- 徽章由 shields.io 实时渲染；项目清单与简介在 workflow 中维护，此表格由 GitHub Actions 校正 -->',
-              '',
-              table,
-              '',
-            ].join('\n');
-            const updated = readme.slice(0, startIndex) + section + readme.slice(endIndex);
-            fs.writeFileSync(readmePath, updated);
-            core.info(`Refreshed ${rows.length} public projects`);
+
+            function replaceSection(content, label, table) {
+              const startMarker = `<!-- ${label}:START -->`;
+              const endMarker = `<!-- ${label}:END -->`;
+              const startIndex = content.indexOf(startMarker);
+              const endIndex = content.indexOf(endMarker);
+              if (startIndex === -1 || endIndex === -1 || endIndex <= startIndex) {
+                throw new Error(`${label} markers missing or out of order in profile/README.md`);
+              }
+              return content.slice(0, startIndex) + startMarker + '\n' + table + content.slice(endIndex);
+            }
+
+            const worldTable = await renderSection(worldProjects, 'WORLD');
+            const featuredTable = await renderSection(projects, 'PROJECTS');
+            readme = replaceSection(readme, 'WORLD', worldTable);
+            readme = replaceSection(readme, 'PROJECTS', featuredTable);
+            fs.writeFileSync(readmePath, readme);
 
       - name: Rebuild organization contributor wall
         uses: actions/github-script@v7
