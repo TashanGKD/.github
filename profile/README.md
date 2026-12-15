@@ -93,7 +93,7 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 
 <div align="center">
 
-<img src="assets/activity.svg" width="800" alt="他山开源活动 · 近 52 周 973 次提交" />
+<img src="assets/activity.svg" width="800" alt="他山开源活动 · 近 52 周 975 次提交" />
 
 </div>
 <!-- ACTIVITY:END -->
