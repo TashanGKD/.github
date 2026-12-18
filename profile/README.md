@@ -93,7 +93,7 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 
 <div align="center">
 
-<img src="assets/activity.svg" width="800" alt="他山开源活动 · 近 52 周 980 次提交" />
+<img src="assets/activity.svg" width="800" alt="他山开源活动 · 近 52 周 1033 次提交" />
 
 </div>
 <!-- ACTIVITY:END -->
@@ -154,6 +154,7 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 <a href="https://github.com/Osgood001" title="Osgood001"><img src="https://avatars.githubusercontent.com/u/60919782?v=4&s=64" width="48" height="48" alt="Osgood001" /></a>
 <a href="https://github.com/gqy22" title="gqy22"><img src="https://avatars.githubusercontent.com/u/220884552?v=4&s=64" width="48" height="48" alt="gqy22" /></a>
 <a href="https://github.com/zhang2023-byte" title="zhang2023-byte"><img src="https://avatars.githubusercontent.com/u/136783900?v=4&s=64" width="48" height="48" alt="zhang2023-byte" /></a>
+<a href="https://github.com/sezejmatthias-afk" title="sezejmatthias-afk"><img src="https://avatars.githubusercontent.com/u/353202461?v=4&s=64" width="48" height="48" alt="sezejmatthias-afk" /></a>
 
 </div>
 <!-- CONTRIBUTORS:END -->
