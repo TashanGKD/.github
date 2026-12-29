@@ -93,7 +93,7 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 
 <div align="center">
 
-<img src="assets/activity.svg" width="800" alt="他山开源活动 · 近 52 周 1137 次提交" />
+<img src="assets/activity.svg" width="800" alt="他山开源活动 · 近 52 周 1140 次提交" />
 
 </div>
 <!-- ACTIVITY:END -->
@@ -154,11 +154,11 @@ We strive to preserve and share knowledge, recognize contributions and help expl
 <a href="https://github.com/DengQinghui-1" title="DengQinghui-1"><img src="https://avatars.githubusercontent.com/u/359068254?v=4&s=64" width="48" height="48" alt="DengQinghui-1" /></a>
 <a href="https://github.com/sezejmatthias-afk" title="sezejmatthias-afk"><img src="https://avatars.githubusercontent.com/u/353202461?v=4&s=64" width="48" height="48" alt="sezejmatthias-afk" /></a>
 <a href="https://github.com/16571" title="16571"><img src="https://avatars.githubusercontent.com/u/234746169?v=4&s=64" width="48" height="48" alt="16571" /></a>
-<a href="https://github.com/Osgood001" title="Osgood001"><img src="https://avatars.githubusercontent.com/u/60919782?v=4&s=64" width="48" height="48" alt="Osgood001" /></a>
+<a href="https://github.com/UCAS2026" title="UCAS2026"><img src="https://avatars.githubusercontent.com/u/368147731?v=4&s=64" width="48" height="48" alt="UCAS2026" /></a>
 <br/>
+<a href="https://github.com/Osgood001" title="Osgood001"><img src="https://avatars.githubusercontent.com/u/60919782?v=4&s=64" width="48" height="48" alt="Osgood001" /></a>
 <a href="https://github.com/gqy22" title="gqy22"><img src="https://avatars.githubusercontent.com/u/220884552?v=4&s=64" width="48" height="48" alt="gqy22" /></a>
 <a href="https://github.com/zhang2023-byte" title="zhang2023-byte"><img src="https://avatars.githubusercontent.com/u/136783900?v=4&s=64" width="48" height="48" alt="zhang2023-byte" /></a>
-<a href="https://github.com/UCAS2026" title="UCAS2026"><img src="https://avatars.githubusercontent.com/u/368147731?v=4&s=64" width="48" height="48" alt="UCAS2026" /></a>
 
 </div>
 <!-- CONTRIBUTORS:END -->
